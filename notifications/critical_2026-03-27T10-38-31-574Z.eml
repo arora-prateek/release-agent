@@ -1,0 +1,29 @@
+From: release-agent@company.com
+To: dev@company.com, lead@company.com, devops@company.com, oncall@company.com
+Subject: [CRITICAL] payment-service v2.4.0 — Rollback Triggered
+Date: Fri, 27 Mar 2026 10:38:31 GMT
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+X-Release-Agent: true
+X-Priority: 1
+
+<!DOCTYPE html>
+<html><body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111827;margin:0;padding:20px;background:#f9fafb">
+  <div style="max-width:600px;margin:0 auto;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.1)">
+    <div style="background:#ef4444;padding:20px 24px;color:#fff">
+      <h1 style="margin:0;font-size:18px">[CRITICAL] payment-service v2.4.0 — Rollback Triggered</h1>
+      <p style="margin:4px 0 0;opacity:0.9;font-size:13px">payment-service | production | 2026-03-27 10:38:31</p>
+    </div>
+    <div style="padding:24px">
+      
+      <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:16px;margin:16px 0">
+        <strong style="color:#dc2626">Rollback Executed</strong><br>
+        Rolled back from v2.4.0 to v2.3.1<br>
+        RCA Report: RCA_payment-service_v2.4.0_2026-03-27_16-08-31.md
+      </div>
+      <h2 style="font-size:15px;margin:20px 0 10px;color:#374151">Performance Metrics</h2>
+      <table style="width:100%;border-collapse:collapse;font-size:13px"><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">Health Score</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">38/100 (CRITICAL)</td></tr><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">Error Rate</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">28%</td></tr><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">Success Rate</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">72%</td></tr><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">p99 Latency</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">4096ms</td></tr><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">p95 Latency</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">4016ms</td></tr><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">Slow Queries</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">0</td></tr><tr><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;font-weight:600;color:#374151">Window Requests</td><td style="padding:6px 12px;border-bottom:1px solid #e5e7eb;color:#111827">75</td></tr></table>
+      <p style="margin-top:20px;font-size:12px;color:#9ca3af">Sent by Release Observability Agent at 2026-03-27T10:38:31.574Z</p>
+    </div>
+  </div>
+</body></html>
